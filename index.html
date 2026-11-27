@@ -1,0 +1,432 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>مليون دينار جبل طارق</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;500;800&display=swap">
+<style>
+/* مسرح ليلي واحد: بطاقة في الوسط، وحلقة وقت من 30 قطعة تلوّن شرائح النقاط */
+:root{color-scheme:dark;--bg:#071a24;--panel:#0d2c3a;--line:#2a5566;--fg:#f4f1e6;--mute:#9dbcc4;--gold:#f2c14e;--go:#38c98b;--mid:#f29b38;--low:#ef5d60;--ink:#10232c;
+--d:"Reem Kufi","Tajawal",Tahoma,sans-serif;--b:"Tajawal",Tahoma,Arial,sans-serif}
+body{background:var(--bg) radial-gradient(ellipse 90% 55% at 50% 0,#14485a 0,transparent 70%);background-attachment:fixed;color:var(--fg);font:500 17px/1.7 var(--b);min-height:100vh}
+#app{direction:rtl;max-width:760px;margin:auto;padding-block:18px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+*{box-sizing:border-box}
+header{text-align:center;display:grid;gap:2px;justify-items:center}
+.star{width:54px;height:54px}
+.school{color:var(--mute);letter-spacing:0;font-size:1.05rem;margin:0}
+h1{font:700 clamp(2rem,8vw,3.4rem)/1.25 var(--d);margin:0;color:var(--gold);text-wrap:balance}
+h2{font:700 1.5rem/1.4 var(--d);margin:0 0 10px;color:var(--gold)}
+header.small h1{font-size:1.35rem}header.small .star{display:none}header.small .school{font-size:.9rem}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:18px;min-width:0}
+label{display:block;font-weight:800;margin-bottom:6px}
+input,textarea{width:100%;font:500 1.05rem var(--b);color:var(--fg);background:#06151d;border:2px solid var(--line);border-radius:12px;padding:11px 14px;margin-bottom:14px}
+button{font:800 1.05rem var(--b);cursor:pointer;border-radius:999px;border:2px solid var(--gold);background:var(--gold);color:var(--ink);padding:10px 26px}
+button.ghost{background:transparent;color:var(--gold)}
+button:disabled{opacity:.45;cursor:not-allowed}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.grades{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:16px}
+.grades button{background:transparent;color:var(--fg);border-color:var(--line);border-radius:12px;padding:8px 0;font-family:var(--d);font-size:1.3rem}
+.grades button[aria-pressed=true]{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:center}
+.bands{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;margin:0 0 18px;padding:0;list-style:none;font-size:.9rem;line-height:1.5}
+.bands li{border-top:5px solid var(--c);padding-top:6px}.bands b{display:block;font-size:1.05rem;color:var(--c)}
+.err{color:var(--low);min-height:1.5em;margin:6px 0 0;text-align:center}
+.hud{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-top:14px}
+.hud div{min-width:0}.hud small{display:block;color:var(--mute)}.hud b{font:700 1.25rem var(--d);font-variant-numeric:tabular-nums}
+.clock{position:relative;width:150px;height:150px;margin:6px auto 0}
+.clock svg{width:100%;height:100%}
+.clock span{position:absolute;inset:0;display:grid;place-content:center;font:700 3.2rem/1 var(--d);font-variant-numeric:tabular-nums}
+.worth{text-align:center;margin:4px 0;font-weight:800;font-variant-numeric:tabular-nums}
+.q{font:700 clamp(1.2rem,4.6vw,1.65rem)/1.7 var(--d);text-align:center;background:var(--panel);border:2px solid var(--gold);padding:16px 30px;margin:8px 0 14px;border-radius:999px/60px}
+.ans{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ans button{background:var(--panel);color:var(--fg);border-color:var(--line);text-align:right;display:flex;gap:10px;align-items:center;border-radius:999px;min-height:60px;padding:10px 20px;line-height:1.5}
+.ans button i{font-style:normal;color:var(--gold);font-family:var(--d)}
+.ans button:disabled{opacity:1;cursor:default}
+.ans button.ok{background:var(--go);border-color:var(--go);color:var(--ink)}
+.ans button.no{background:var(--low);border-color:var(--low);color:var(--ink)}
+.ans button.ok i,.ans button.no i{color:var(--ink)}
+.msg{text-align:center;min-height:3.4em;font-size:1.15rem;font-weight:800;margin:12px 0}
+.steps{display:grid;grid-template-columns:repeat(16,1fr);gap:3px;margin-top:10px}
+.steps span{height:8px;border-radius:4px;background:var(--line)}
+.steps .ok{background:var(--go)}.steps .no{background:var(--low)}.steps .now{background:var(--gold)}
+.big{font:700 clamp(2.4rem,11vw,4.4rem)/1.3 var(--d);color:var(--gold);text-align:center;font-variant-numeric:tabular-nums}
+.center{text-align:center}
+.code{direction:ltr;word-break:break-all;background:#06151d;border:1px dashed var(--line);border-radius:12px;padding:10px;font:400 .85rem monospace;user-select:all}
+.podium{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+.win{border:2px solid var(--gold);border-radius:90px 90px 14px 14px;text-align:center;padding:24px 10px 14px;min-width:0;overflow-wrap:anywhere}
+.win.two{border-color:#c4d4da;margin-top:24px}
+.win em{font:700 1.2rem var(--d);font-style:normal;color:var(--gold);display:block}.win.two em{color:#c4d4da}
+.win b{display:block;font-size:1.1rem}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.95rem;font-variant-numeric:tabular-nums}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{color:var(--mute);font-weight:500}
+@media(max-width:520px){.ans{grid-template-columns:1fr}.q{border-radius:22px;padding:14px}.clock{width:120px;height:120px}.clock span{font-size:2.5rem}}
+@media(prefers-reduced-motion:no-preference){.box,.q{animation:up .35s ease both}@keyframes up{from{transform:translateY(10px)}}}
+</style>
+<div id="app" lang="ar" dir="rtl">
+<header id="head">
+<svg class="star" viewBox="-30 -30 60 60" aria-hidden="true"><g fill="none" stroke="#f2c14e" stroke-width="2.5"><rect x="-18" y="-18" width="36" height="36"/><rect x="-18" y="-18" width="36" height="36" transform="rotate(45)"/><circle r="8" fill="#f2c14e"/></g></svg>
+<p class="school">مدرسة جبل طارق</p>
+<h1>من سيربح المليون دينار؟</h1>
+</header>
+<main id="view"></main>
+</div>
+<script>
+/* بنك الأسئلة: لكل سؤال [نص السؤال، الإجابة الصحيحة، خطأ، خطأ، خطأ] مرتبة من الأسهل إلى الأصعب */
+const BANK={
+4:[[
+["كم عدد أركان الإسلام؟","خمسة","أربعة","ستة","سبعة"],
+["ما أول سورة في ترتيب المصحف الشريف؟","الفاتحة","البقرة","الناس","العلق"],
+["ما عاصمة المملكة الأردنية الهاشمية؟","عمّان","إربد","الزرقاء","العقبة"],
+["كم عدد الصلوات المفروضة في اليوم والليلة؟","خمس","ثلاث","أربع","ست"],
+["في أي شهر يصوم المسلمون؟","رمضان","شعبان","شوال","محرم"],
+["كم لوناً في علم الأردن؟","أربعة","ثلاثة","خمسة","اثنان"],
+["ماذا نقول قبل البدء بالطعام؟","بسم الله","الحمد لله","سبحان الله","الله أكبر"],
+["ما اسم الكوكب الذي نعيش عليه؟","الأرض","المريخ","الزهرة","المشتري"],
+["من النبي الذي أمره الله ببناء السفينة؟","نوح عليه السلام","موسى عليه السلام","عيسى عليه السلام","يوسف عليه السلام"],
+["ما المدينة الأردنية الأثرية المعروفة بالمدينة الوردية؟","البترا","جرش","أم قيس","مادبا"],
+["كم عدد ركعات صلاة المغرب؟","ثلاث","ركعتان","أربع","خمس"],
+["ما اسم أم النبي محمد صلى الله عليه وسلم؟","آمنة بنت وهب","حليمة السعدية","خديجة بنت خويلد","فاطمة بنت أسد"],
+["ما جمع كلمة «كتاب»؟","كُتُب","كاتبون","مكاتب","كتابة"],
+["ما المدينة الأردنية المطلة على البحر الأحمر؟","العقبة","الكرك","السلط","معان"],
+["ما أقصر سورة في القرآن الكريم؟","الكوثر","الإخلاص","العصر","النصر"],
+["في أي غار نزل الوحي على النبي صلى الله عليه وسلم أول مرة؟","غار حراء","غار ثور","غار الرقيم","غار أُحد"]
+],[
+["من خاتم الأنبياء والمرسلين؟","محمد صلى الله عليه وسلم","عيسى عليه السلام","موسى عليه السلام","إبراهيم عليه السلام"],
+["ما قبلة المسلمين في الصلاة؟","الكعبة المشرفة","المسجد النبوي","جبل عرفات","غار حراء"],
+["كم عدد أيام الأسبوع؟","سبعة","خمسة","ستة","ثمانية"],
+["ما الكتاب السماوي الذي أُنزل على النبي محمد صلى الله عليه وسلم؟","القرآن الكريم","التوراة","الإنجيل","الزبور"],
+["كم عدد ركعات صلاة الفجر المفروضة؟","ركعتان","ثلاث","أربع","ركعة واحدة"],
+["ما العملة الرسمية في الأردن؟","الدينار","الريال","الدرهم","الليرة"],
+["ما العيد الذي يأتي بعد شهر رمضان؟","عيد الفطر","عيد الأضحى","عيد الاستقلال","عيد العمال"],
+["أي من هذه الحيوانات يُلقّب بسفينة الصحراء؟","الجمل","الحصان","الفيل","الغزال"],
+["من النبي الذي ابتلعه الحوت؟","يونس عليه السلام","أيوب عليه السلام","صالح عليه السلام","هود عليه السلام"],
+["ما البحر المشهور بأنه أخفض بقعة على سطح الأرض؟","البحر الميت","البحر الأحمر","البحر المتوسط","البحر الأسود"],
+["كم عدد أركان الإيمان؟","ستة","خمسة","أربعة","سبعة"],
+["ما المدينة التي وُلد فيها النبي صلى الله عليه وسلم؟","مكة المكرمة","المدينة المنورة","الطائف","القدس"],
+["ما ضد كلمة «الكرم»؟","البخل","الشجاعة","الصدق","الجود"],
+["كم عدد فصول السنة؟","أربعة","ثلاثة","خمسة","ستة"],
+["ما السورة التي تعدل ثلث القرآن؟","الإخلاص","الفلق","الكوثر","الفاتحة"],
+["من أول من آمن بالنبي صلى الله عليه وسلم من النساء؟","خديجة رضي الله عنها","عائشة رضي الله عنها","فاطمة رضي الله عنها","حفصة رضي الله عنها"]
+]],
+5:[[
+["ما الركن الأول من أركان الإسلام؟","الشهادتان","الصلاة","الزكاة","الصوم"],
+["كم عدد أجزاء القرآن الكريم؟","30","20","40","60"],
+["متى يحتفل الأردن بعيد الاستقلال؟","25 أيار","1 أيار","10 حزيران","2 آذار"],
+["من أول الخلفاء الراشدين؟","أبو بكر الصديق","عمر بن الخطاب","عثمان بن عفان","علي بن أبي طالب"],
+["ما أكبر محافظة في الأردن من حيث المساحة؟","معان","العاصمة","إربد","المفرق"],
+["ما الطهارة بالتراب الطاهر عند فقد الماء؟","التيمم","الوضوء","الغسل","المسح"],
+["ما الغاز الذي يحتاجه الإنسان في التنفس؟","الأكسجين","النيتروجين","الهيدروجين","ثاني أكسيد الكربون"],
+["إلى أي مدينة هاجر النبي صلى الله عليه وسلم؟","المدينة المنورة","الطائف","القدس","دمشق"],
+["ما أطول سورة في القرآن الكريم؟","البقرة","آل عمران","النساء","الأعراف"],
+["ما المدينة الأردنية المشهورة بشارع الأعمدة والساحة البيضاوية؟","جرش","البترا","الكرك","عجلون"],
+["من النبي الملقّب بخليل الله؟","إبراهيم عليه السلام","موسى عليه السلام","إسماعيل عليه السلام","داود عليه السلام"],
+["ما نوع الكلمة «يكتبُ»؟","فعل مضارع","فعل ماضٍ","فعل أمر","اسم"],
+["من مؤذن الرسول صلى الله عليه وسلم المشهور؟","بلال بن رباح","أنس بن مالك","زيد بن حارثة","أبو هريرة"],
+["ما الشجرة الوطنية في الأردن؟","البلوط (الملّول)","الزيتون","النخيل","الصنوبر"],
+["ما السورة التي لا تبدأ بالبسملة؟","التوبة","النمل","الأنفال","يس"],
+["ما أول غزوة كبرى في الإسلام؟","بدر","أُحد","الخندق","حنين"]
+],[
+["ما الركن الثاني من أركان الإسلام؟","إقامة الصلاة","الحج","الصوم","الشهادتان"],
+["في أي شهر هجري يؤدي المسلمون فريضة الحج؟","ذو الحجة","رمضان","محرم","رجب"],
+["من مؤسس المملكة الأردنية الهاشمية؟","الملك عبدالله الأول","الملك طلال","الملك الحسين بن طلال","الشريف الحسين بن علي"],
+["ما اسم الملَك الموكل بالوحي؟","جبريل عليه السلام","ميكائيل عليه السلام","إسرافيل عليه السلام","مالك"],
+["ما عدد سور القرآن الكريم؟","114","110","120","104"],
+["ما الزهرة الوطنية في الأردن؟","السوسنة السوداء","الياسمين","شقائق النعمان","النرجس"],
+["من الصحابي الملقّب بالفاروق؟","عمر بن الخطاب","عثمان بن عفان","خالد بن الوليد","أبو عبيدة بن الجراح"],
+["ما العضو الذي يضخ الدم في جسم الإنسان؟","القلب","الرئة","المعدة","الكبد"],
+["من النبي الذي كلّمه الله تعالى ولُقّب بكليم الله؟","موسى عليه السلام","إبراهيم عليه السلام","نوح عليه السلام","سليمان عليه السلام"],
+["في أي محافظة أردنية تقع قلعة عجلون؟","عجلون","الكرك","الطفيلة","مادبا"],
+["كم عدد ركعات صلاة العشاء المفروضة؟","أربع","ثلاث","ركعتان","خمس"],
+["ما إعراب كلمة «الطالبُ» في: نجحَ الطالبُ؟","فاعل","مفعول به","مبتدأ","خبر"],
+["من مرضعة النبي صلى الله عليه وسلم من بني سعد؟","حليمة السعدية","آمنة بنت وهب","ثويبة الأسلمية","أم أيمن"],
+["ما المدينة الأردنية المشهورة بالخريطة الفسيفسائية؟","مادبا","السلط","إربد","الرمثا"],
+["ما السورة التي ذُكرت فيها البسملة مرتين؟","النمل","التوبة","هود","مريم"],
+["في أي سنة هجرية وقعت غزوة بدر؟","الثانية","الأولى","الثالثة","الخامسة"]
+]],
+6:[[
+["ما المصدر الثاني من مصادر التشريع الإسلامي؟","السنة النبوية","القرآن الكريم","الإجماع","القياس"],
+["من الخليفة الراشد الذي جمع الناس على مصحف واحد؟","عثمان بن عفان","أبو بكر الصديق","عمر بن الخطاب","علي بن أبي طالب"],
+["في أي عام استقل الأردن؟","1946","1921","1952","1967"],
+["ما حكم صلاة الجمعة على الرجل البالغ المقيم القادر؟","فرض عين","سنة مؤكدة","فرض كفاية","مستحبة"],
+["أي الكواكب أقرب إلى الشمس؟","عطارد","الزهرة","الأرض","المريخ"],
+["من الصحابي الملقّب بسيف الله المسلول؟","خالد بن الوليد","سعد بن أبي وقاص","حمزة بن عبد المطلب","الزبير بن العوام"],
+["ما الغزوة التي حُفر فيها خندق حول المدينة؟","الأحزاب","بدر","أُحد","تبوك"],
+["ما أعلى قمة جبلية في الأردن؟","جبل أم الدامي","جبل رم","جبل نيبو","جبل عجلون"],
+["ما الكتاب السماوي الذي أُنزل على داود عليه السلام؟","الزبور","التوراة","الإنجيل","صحف إبراهيم"],
+["من هم أصحاب البترا الذين اتخذوها عاصمة لهم؟","الأنباط","الرومان","المؤابيون","العمونيون"],
+["في أي معركة استشهد القادة زيد وجعفر وابن رواحة رضي الله عنهم في أرض الأردن؟","مؤتة","اليرموك","حطين","القادسية"],
+["ما جمع المذكر السالم من كلمة «معلّم» في حالة الرفع؟","معلّمون","معلّمين","معلّمات","معالم"],
+["ما السورة التي تلقّب بـ«عروس القرآن» في المشهور وتتكرر فيها آية «فبأي آلاء ربكما تكذبان»؟","الرحمن","يس","الملك","الواقعة"],
+["ما العملية التي يصنع بها النبات غذاءه؟","البناء الضوئي","التنفس","النتح","التبخر"],
+["كم سنة استمر نزول القرآن الكريم تقريباً؟","23 سنة","10 سنوات","13 سنة","30 سنة"],
+["من الصحابي المدفون في الأغوار الأردنية والملقّب بأمين الأمة؟","أبو عبيدة عامر بن الجراح","معاذ بن جبل","شرحبيل بن حسنة","ضرار بن الأزور"]
+],[
+["ما معنى الإحسان كما ورد في الحديث الشريف؟","أن تعبد الله كأنك تراه","أن تساعد الفقراء فقط","أن تصوم كل يوم","أن تحفظ القرآن"],
+["من أول من أسلم من الصبيان؟","علي بن أبي طالب","زيد بن حارثة","أنس بن مالك","عبدالله بن عباس"],
+["متى تولى الملك عبدالله الثاني سلطاته الدستورية؟","عام 1999","عام 1996","عام 2001","عام 2005"],
+["ما الزكاة الواجبة في نهاية شهر رمضان؟","زكاة الفطر","زكاة المال","زكاة الزروع","زكاة الأنعام"],
+["ما أكبر قارة في العالم مساحةً؟","آسيا","إفريقيا","أوروبا","أمريكا الشمالية"],
+["من النبي الذي سخّر الله له الريح وعلّمه منطق الطير؟","سليمان عليه السلام","داود عليه السلام","يوسف عليه السلام","زكريا عليه السلام"],
+["ما المعاهدة التي عقدها النبي صلى الله عليه وسلم مع قريش في السنة السادسة للهجرة؟","صلح الحديبية","بيعة العقبة","حلف الفضول","وثيقة المدينة"],
+["ما النهر الذي يفصل بين الأردن وفلسطين؟","نهر الأردن","نهر اليرموك","نهر الزرقاء","نهر العاصي"],
+["كم عدد أولي العزم من الرسل؟","خمسة","أربعة","سبعة","خمسة وعشرون"],
+["ما القصر الأموي الأردني المشهور برسومه الجدارية والمدرج في التراث العالمي؟","قصير عمرة","قصر المشتى","قصر الحرانة","قصر الأزرق"],
+["من القائد المسلم في معركة حطين؟","صلاح الدين الأيوبي","سيف الدين قطز","الظاهر بيبرس","نور الدين زنكي"],
+["ما علامة رفع المثنى؟","الألف","الواو","الياء","الضمة"],
+["ما أول ما نزل من القرآن الكريم؟","مطلع سورة العلق","سورة الفاتحة","مطلع سورة المدثر","سورة القلم كاملة"],
+["ما وحدة قياس القوة؟","نيوتن","جول","واط","متر"],
+["ما اسم ناقة النبي صلى الله عليه وسلم المشهورة؟","القصواء","البراق","دُلدُل","اليعفور"],
+["في أي سنة هجرية وقعت معركة مؤتة؟","الثامنة","السادسة","العاشرة","الثالثة"]
+]],
+7:[[
+["ما التعريف الصحيح للحديث القدسي؟","ما يرويه النبي عن ربه من غير القرآن","كل آية نزلت في القدس","قول الصحابي","اجتهاد العلماء"],
+["ما الخليفة الذي بدأ في عهده التأريخ بالهجرة؟","عمر بن الخطاب","أبو بكر الصديق","عثمان بن عفان","معاوية بن أبي سفيان"],
+["في عهد أي ملك صدر دستور الأردن الحالي عام 1952؟","الملك طلال","الملك عبدالله الأول","الملك الحسين","الملك عبدالله الثاني"],
+["ما حكم المد الطبيعي في التجويد من حيث مقداره؟","حركتان","أربع حركات","خمس حركات","ست حركات"],
+["ما المعركة التي انتصر فيها المسلمون على الروم عام 15 للهجرة؟","اليرموك","القادسية","نهاوند","مؤتة"],
+["ما الجزء المسؤول عن إنتاج الطاقة في الخلية؟","الميتوكوندريا","النواة","الغشاء الخلوي","الفجوة"],
+["متى وقعت معركة الكرامة؟","21 آذار 1968","5 حزيران 1967","6 تشرين الأول 1973","25 أيار 1946"],
+["من صاحب كتاب «صحيح البخاري»؟","محمد بن إسماعيل البخاري","مسلم بن الحجاج","أحمد بن حنبل","مالك بن أنس"],
+["ما أحكام النون الساكنة والتنوين؟","الإظهار والإدغام والإقلاب والإخفاء","المد والقصر","التفخيم والترقيق","الوقف والابتداء"],
+["من العالم المسلم الملقّب بأبي الجبر؟","الخوارزمي","ابن سينا","ابن الهيثم","جابر بن حيان"],
+["من الصحابي الذي أرسله النبي صلى الله عليه وسلم إلى اليمن معلّماً وقاضياً وله مقام في الأغوار؟","معاذ بن جبل","أبو ذر الغفاري","سلمان الفارسي","حذيفة بن اليمان"],
+["ما عمل «كان» وأخواتها؟","ترفع الاسم وتنصب الخبر","تنصب الاسم وترفع الخبر","تجزم الفعل","تنصب المفعولين"],
+["ما السورة التي تُختم بها تلاوة المصحف حسب ترتيبه؟","الناس","الفلق","الإخلاص","المسد"],
+["ما أخفض نقطة يابسة على الأرض تقع على شواطئ أي بحر؟","البحر الميت","بحر قزوين","البحر الأحمر","بحر العرب"],
+["من أول سفير في الإسلام؟","مصعب بن عمير","جعفر بن أبي طالب","دحية الكلبي","عمرو بن العاص"],
+["ما المملكة الأردنية القديمة التي خلّد ملكها ميشع انتصاراته على مسلّة؟","مؤاب","أدوم","عمّون","الأنباط"]
+],[
+["ما المقصود بالتوكل على الله؟","الأخذ بالأسباب مع الاعتماد على الله","ترك العمل","الاعتماد على الناس","انتظار الرزق دون سعي"],
+["من الخليفة الأموي الذي بنى قبة الصخرة؟","عبد الملك بن مروان","الوليد بن عبد الملك","معاوية بن أبي سفيان","عمر بن عبد العزيز"],
+["ما اسم المجلسين اللذين يتكون منهما مجلس الأمة الأردني؟","الأعيان والنواب","الشورى والنواب","الوزراء والأعيان","القضاء والنواب"],
+["ما حكم النون الساكنة إذا جاء بعدها حرف الباء؟","الإقلاب","الإظهار","الإدغام","الإخفاء"],
+["من العالم المسلم صاحب كتاب «القانون في الطب»؟","ابن سينا","الرازي","ابن النفيس","الزهراوي"],
+["ما الغاز الأكثر نسبة في الغلاف الجوي؟","النيتروجين","الأكسجين","ثاني أكسيد الكربون","الأرغون"],
+["متى انطلقت الثورة العربية الكبرى؟","عام 1916","عام 1908","عام 1920","عام 1946"],
+["من صاحب كتاب «الموطأ»؟","الإمام مالك","الإمام الشافعي","الإمام أحمد","الإمام أبو حنيفة"],
+["ما حروف الإظهار الحلقي؟","ء هـ ع ح غ خ","ي ر م ل و ن","ق ط ب ج د","ص ض ط ظ"],
+["من العالم المسلم الذي اشتهر بعلم البصريات وكتاب «المناظر»؟","ابن الهيثم","البيروني","الإدريسي","ابن خلدون"],
+["من الصحابي الذي أشار بحفر الخندق؟","سلمان الفارسي","أبو بكر الصديق","سعد بن معاذ","الحباب بن المنذر"],
+["ما عمل «إنّ» وأخواتها؟","تنصب الاسم وترفع الخبر","ترفع الاسم وتنصب الخبر","تجر الاسم","تجزم الفعلين"],
+["ما أول مسجد بُني في الإسلام؟","مسجد قباء","المسجد النبوي","مسجد القبلتين","المسجد الأموي"],
+["ما القلعة الأردنية التي بُنيت في العهد الأيوبي للإشراف على طرق وادي الأردن؟","قلعة عجلون","قلعة الكرك","قلعة الشوبك","قلعة العقبة"],
+["من كاتب الوحي الذي كُلّف بجمع القرآن في عهد أبي بكر؟","زيد بن ثابت","أبيّ بن كعب","عبدالله بن مسعود","معاوية بن أبي سفيان"],
+["ما المعركة التي أوقف فيها المسلمون زحف المغول عام 658 للهجرة؟","عين جالوت","حطين","الزلاقة","ملاذكرد"]
+]],
+8:[[
+["ما العلم الذي يُعنى بدراسة سند الحديث ومتنه؟","علم مصطلح الحديث","علم أصول الفقه","علم التفسير","علم التجويد"],
+["ما الإجماع في أصول الفقه؟","اتفاق مجتهدي الأمة في عصر على حكم شرعي","رأي عالم واحد","عادة أهل بلد","قياس فرع على أصل"],
+["ما الاسم الذي عُرفت به عمّان في العهد اليوناني الروماني؟","فيلادلفيا","جراسا","جدارا","بيلا"],
+["ما نصاب الزكاة في الذهب بالتقدير المعاصر المشهور؟","85 غراماً","20 غراماً","200 غرام","595 غراماً"],
+["ما الرمز الكيميائي للحديد؟","Fe","Ir","F","H"],
+["من أول من دوّن الحديث رسمياً بأمر من الخلفاء، بتكليف من عمر بن عبد العزيز؟","ابن شهاب الزهري","البخاري","مالك بن أنس","الحسن البصري"],
+["في أي عام تأسست إمارة شرق الأردن؟","1921","1916","1928","1946"],
+["ما أركان القياس؟","الأصل والفرع والعلة وحكم الأصل","النية والعمل والقول","السند والمتن","الإيجاب والقبول فقط"],
+["من مؤلف كتاب «المقدمة» ويُعد رائد علم الاجتماع؟","ابن خلدون","ابن رشد","الفارابي","المسعودي"],
+["ما المقصود بالآيات المكية في المشهور؟","ما نزل قبل الهجرة","ما نزل في مكة فقط","ما نزل بعد الفتح","ما خاطب أهل مكة فقط"],
+["ما البحر الشعري الذي تفعيلاته «فعولن مفاعيلن فعولن مفاعلن»؟","الطويل","البسيط","الكامل","الوافر"],
+["من الطبيب المسلم الذي وصف الدورة الدموية الصغرى؟","ابن النفيس","ابن سينا","الرازي","الزهراوي"],
+["ما حكم المد اللازم من حيث مقداره؟","ست حركات","حركتان","أربع حركات","حركة واحدة"],
+["ما الوثيقة التي أصدرتها عمّان عام 2004 لبيان صورة الإسلام السمحة؟","رسالة عمّان","كلمة سواء","وثيقة المدينة","الأوراق النقاشية"],
+["كم عدد الأحاديث في «الأربعين النووية» مع زيادة النووي على الأربعين؟","42","40","45","50"],
+["من الصحابي الذي حمل رسالة النبي صلى الله عليه وسلم إلى هرقل؟","دحية الكلبي","حاطب بن أبي بلتعة","عبدالله بن حذافة","عمرو بن أمية"]
+],[
+["ما المقاصد الضرورية الخمسة في الشريعة؟","حفظ الدين والنفس والعقل والنسل والمال","الصلاة والصوم والزكاة والحج والجهاد","العدل والصدق والأمانة والصبر والشكر","القرآن والسنة والإجماع والقياس والعرف"],
+["ما الحديث المتواتر؟","ما رواه جمع يستحيل تواطؤهم على الكذب","ما رواه صحابي واحد","ما انقطع سنده","ما نُسب إلى التابعي"],
+["ما الاسم القديم لمدينة أم قيس؟","جدارا","فيلادلفيا","جراسا","أبيلا"],
+["على من تجب الكفارة الكبرى في رمضان بالاتفاق؟","من أفسد صومه بالجماع عمداً","من أكل ناسياً","المسافر المفطر","المريض المفطر"],
+["ما الرمز الكيميائي للصوديوم؟","Na","So","S","N"],
+["من الإمام صاحب كتاب «الرسالة» في أصول الفقه؟","الشافعي","أبو حنيفة","مالك","أحمد بن حنبل"],
+["متى عُرّبت قيادة الجيش العربي الأردني؟","1 آذار 1956","25 أيار 1946","21 آذار 1968","11 نيسان 1921"],
+["ما النسخ في اصطلاح الأصوليين؟","رفع حكم شرعي بدليل شرعي متأخر","كتابة المصحف","تخصيص العام","تفسير المجمل"],
+["من العالم المسلم الذي رسم خريطة للعالم لملك صقلية روجر الثاني؟","الإدريسي","ابن بطوطة","البيروني","ياقوت الحموي"],
+["ما اسم السورة التي تضم آية الدَّين، أطول آية في القرآن؟","البقرة","النساء","المائدة","الطلاق"],
+["ما البلاغة في قولنا «الجندي أسدٌ»؟","تشبيه بليغ","كناية","طباق","جناس"],
+["من العالم المسلم الملقّب بأبي الكيمياء؟","جابر بن حيان","الخوارزمي","الكندي","ابن البيطار"],
+["ما حكم الميم الساكنة إذا جاء بعدها حرف الباء؟","الإخفاء الشفوي","الإدغام الشفوي","الإظهار الشفوي","الإقلاب"],
+["في أي عام أُدرجت البترا على قائمة التراث العالمي لليونسكو؟","1985","1975","1995","2007"],
+["من الخليفة الذي أمر بتعريب الدواوين وسكّ النقود الإسلامية؟","عبد الملك بن مروان","هارون الرشيد","عمر بن الخطاب","المأمون"],
+["من مؤلف تفسير «جامع البيان عن تأويل آي القرآن»؟","الإمام الطبري","ابن كثير","القرطبي","الزمخشري"]
+]]
+};
+
+</script>
+<script>
+const VALUES=[1000,2000,3000,4000,5000,10000,15000,20000,30000,40000,60000,80000,110000,150000,200000,270000];
+const LIMIT=30, LOCAL_PIN="7391", FIRST_FRIDAY=Date.UTC(2026,10,27);
+const view=document.getElementById('view'), head=document.getElementById('head');
+const mem={};
+const store={get(k,d){try{const v=localStorage.getItem('jt_'+k);return v?JSON.parse(v):(k in mem?mem[k]:d)}catch(e){return k in mem?mem[k]:d}},
+set(k,v){mem[k]=v;try{localStorage.setItem('jt_'+k,JSON.stringify(v))}catch(e){}}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const money=n=>n.toLocaleString('en-US')+' د.أ';
+const secs=ms=>(ms/1000).toFixed(1)+' ث';
+
+/* الأسبوع الحالي حسب توقيت عمّان: يبدأ كل جمعة */
+function week(){
+  let p;try{p=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Amman',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()).split('-').map(Number)}
+  catch(e){const d=new Date();p=[d.getFullYear(),d.getMonth()+1,d.getDate()]}
+  const today=Date.UTC(p[0],p[1]-1,p[2]), back=(new Date(today).getUTCDay()+2)%7, fri=today-back*864e5;
+  const n=Math.round((fri-FIRST_FRIDAY)/6048e5);
+  return {id:new Date(fri).toISOString().slice(0,10),isFriday:back===0,set:((n%2)+2)%2};
+}
+function factor(ms){return ms<=10000?1:ms<=20000?.5:.25}
+const norm=s=>s.trim().replace(/\s+/g,' ').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/[ً-ْـ]/g,'');
+
+let G=null, tick=null, grade=null;
+function show(html,small){clearInterval(tick);head.className=small?'small':'';view.innerHTML=html;scrollTo(0,0)}
+const $=s=>view.querySelector(s);
+
+const sorted=l=>[...l].sort((a,b)=>b.p-a.p||a.t-b.t);
+const same=(a,b)=>a.w===b.w&&a.g===b.g&&norm(a.n)===norm(b.n);
+function standing(all,r){const l=sorted(all.filter(x=>x.w===r.w&&x.g===r.g)),i=l.findIndex(x=>same(x,r));return{result:l[i],rank:i+1,total:l.length}}
+/* ONLINE: داخل Google Apps Script تُحفظ النتائج في جدول مشترك. غير ذلك تُحفظ على هذا الجهاز فقط */
+const ONLINE=typeof google!=='undefined'&&!!(google.script&&google.script.run);
+const LOCAL={
+  status(q){const w=week(),all=store.get('results',[]),r=q&&all.find(x=>same(x,{w:w.id,g:q.g,n:q.n}));
+    return{week:w.id,set:w.set,open:w.isFriday||store.get('open','')===w.id,played:r?standing(all,r):null}},
+  submit(r){const all=store.get('results',[]);if(!all.some(x=>same(x,r))){all.push({...r,d:Date.now()});store.set('results',all)}return standing(all,r)},
+  teacher(q){if(q.pin!==LOCAL_PIN)return{ok:false};const w=week().id;
+    if(q.action==='open')store.set('open',w);
+    if(q.action==='wipe')store.set('results',store.get('results',[]).filter(r=>r.w!==w));
+    return{ok:true,week:w,rows:store.get('results',[])}}
+};
+function api(fn,arg){return new Promise((ok,no)=>{
+  if(!ONLINE){try{ok(LOCAL[fn](arg))}catch(e){no(e)}return}
+  google.script.run.withSuccessHandler(ok).withFailureHandler(no)['api_'+fn](arg);
+})}
+const NET='تعذر الاتصال. تأكد من الإنترنت ثم حاول مرة أخرى.';
+
+function home(){
+  G=store.get('current',null);
+  if(G&&G.week!==week().id){G=null;store.set('current',null)}
+  const mine=store.get('mine',null), pending=store.get('pending',null);
+  show(`<section class="box">
+  ${pending?`<p class="center">نتيجة <b>${esc(pending.n)}</b> لم تُرسل بعد</p><div class="row"><button id="send">أرسل النتيجة</button></div>`:G?`<p class="center">توجد محاولة لم تكتمل باسم <b>${esc(G.name)}</b></p><div class="row"><button id="resume">أكمل المسابقة</button></div>`:`
+  <label for="nm">اسم الطالب الثلاثي</label><input id="nm" autocomplete="off" maxlength="50" placeholder="الاسم الأول واسم الأب واسم العائلة">
+  <label>الصف</label><div class="grades">${[4,5,6,7,8].map(g=>`<button type="button" data-g="${g}" aria-pressed="false" aria-label="الصف ${g}">${g}</button>`).join('')}</div>
+  <ul class="bands"><li style="--c:var(--go)"><b>حتى 10 ثوانٍ</b>كامل القيمة</li><li style="--c:var(--mid)"><b>حتى 20 ثانية</b>نصف القيمة</li><li style="--c:var(--low)"><b>حتى 30 ثانية</b>ربع القيمة</li></ul>
+  <p class="center">16 سؤالاً، ومجموعها مليون دينار أردني (جائزة رمزية)</p>
+  <div class="row"><button id="start">ابدأ المسابقة</button></div>`}
+  <p class="err" id="err" role="alert"></p></section>
+  <div class="row" style="margin-top:16px">${mine&&!pending?'<button class="ghost" id="mine">نتيجتي وترتيبي</button>':''}<button class="ghost" id="teach">دخول المعلم</button></div>`);
+  grade=null;
+  view.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{grade=+b.dataset.g;view.querySelectorAll('[data-g]').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+  $('#teach').onclick=teacher;
+  if($('#mine'))$('#mine').onclick=async e=>{e.target.disabled=true;try{const s=await api('status',{n:mine.n,g:mine.g});
+    if(s.played)finish(s.played);else{e.target.disabled=false;$('#err').textContent='لا توجد نتيجة لك في مسابقة هذا الأسبوع.'}}catch(x){e.target.disabled=false;$('#err').textContent=NET}};
+  if(pending)$('#send').onclick=()=>submit(pending);
+  else if(G)$('#resume').onclick=()=>G.done!=null?next():ask();
+  else $('#start').onclick=async e=>{
+    const btn=e.target, name=$('#nm').value.trim().replace(/\s+/g,' '), err=m=>{$('#err').textContent=m;btn.disabled=false};
+    if(name.split(' ').length<3||!/^[ء-ْa-zA-Z ]+$/.test(name))return err('اكتب اسمك الثلاثي بالحروف (ثلاث كلمات على الأقل).');
+    if(!grade)return err('اختر صفك.');
+    const g=grade;btn.disabled=true;$('#err').textContent='';
+    let s;try{s=await api('status',{n:name,g})}catch(x){return err(NET)}
+    if(!btn.isConnected)return;
+    if(s.played)return err('هذا الاسم شارك في مسابقة هذا الأسبوع. موعدنا الجمعة القادمة.');
+    if(!s.open)return err('المسابقة تُفتح كل يوم جمعة. ننتظرك!');
+    const order=VALUES.map(()=>[0,1,2,3].sort(()=>Math.random()-.5));
+    G={name,grade:g,week:s.week,set:s.set,i:0,score:0,time:0,marks:[],order,started:null,done:null};
+    ask();
+  };
+}
+
+function ring(left){
+  let s='';for(let k=0;k<30;k++){const a=k*12*Math.PI/180, el=k, c=el<10?'var(--go)':el<20?'var(--mid)':'var(--low)', on=k>=30-Math.ceil(left);
+  s+=`<line x1="${Math.sin(a)*46}" y1="${-Math.cos(a)*46}" x2="${Math.sin(a)*57}" y2="${-Math.cos(a)*57}" stroke="${on?c:'var(--line)'}" stroke-width="3.6" stroke-linecap="round"/>`}
+  return `<svg viewBox="-60 -60 120 120" aria-hidden="true">${s}</svg>`;
+}
+
+function ask(){
+  const q=BANK[G.grade][G.set][G.i], v=VALUES[G.i];
+  if(!G.started)G.started=Date.now();
+  store.set('current',G);
+  show(`<div class="hud"><div><small>${esc(G.name)} · الصف ${G.grade}</small><b>السؤال ${G.i+1} من 16</b></div><div style="text-align:left"><small>رصيدك</small><b id="bal">${money(G.score)}</b></div></div>
+  <div class="steps">${VALUES.map((_,k)=>`<span class="${k<G.i?(G.marks[k]?'ok':'no'):k===G.i?'now':''}"></span>`).join('')}</div>
+  <div class="clock" role="timer"><div id="ring"></div><span id="num">30</span></div>
+  <p class="worth" id="worth"></p>
+  <div class="q">${esc(q[0])}</div>
+  <div class="ans">${G.order[G.i].map((o,k)=>`<button data-o="${o}"><i>${'أبجد'[k]})</i><span>${esc(q[1+o])}</span></button>`).join('')}</div>
+  <p class="msg" id="msg" aria-live="polite"></p><div class="row" id="after"></div>`,true);
+  view.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>answer(+b.dataset.o));
+  let last=null;
+  const step=()=>{const ms=Date.now()-G.started;if(ms>=LIMIT*1000)return answer(null);
+    const left=Math.ceil((LIMIT*1000-ms)/1000);if(left===last)return;last=left;
+    $('#num').textContent=left;$('#ring').outerHTML=`<div id="ring" style="height:100%">${ring(left)}</div>`;
+    $('#worth').textContent='قيمة الإجابة الآن: '+money(v*factor(ms))};
+  tick=setInterval(step,100);step();
+}
+
+function answer(o){
+  if(G.done!=null)return;
+  clearInterval(tick);
+  const ms=Math.min(Date.now()-G.started,LIMIT*1000), ok=o===0&&ms<LIMIT*1000, gain=ok?VALUES[G.i]*factor(ms):0;
+  G.score+=gain;G.time+=ms;G.marks[G.i]=ok?1:0;G.done=o??-1;store.set('current',G);
+  view.querySelectorAll('[data-o]').forEach(b=>{b.disabled=true;const k=+b.dataset.o;if(k===0)b.classList.add('ok');else if(k===o)b.classList.add('no')});
+  $('#bal').textContent=money(G.score);$('#worth').textContent='زمن إجابتك: '+secs(ms);
+  $('#msg').textContent=ok?`إجابة صحيحة! ربحت ${money(gain)}`:o===null?'انتهى الوقت. الإجابة الصحيحة باللون الأخضر.':'إجابة غير صحيحة. الإجابة الصحيحة باللون الأخضر.';
+  $('#after').innerHTML=`<button id="nx">${G.i<15?'السؤال التالي':'اعرض نتيجتي'}</button>`;$('#nx').onclick=next;
+}
+function next(){
+  G.done=null;G.started=null;
+  if(G.i<15){G.i++;return ask()}
+  const r={n:G.name,g:G.grade,w:G.week,p:G.score,t:G.time,c:G.marks.filter(Boolean).length};
+  store.set('pending',r);store.set('current',null);G=null;submit(r);
+}
+async function submit(r){
+  show(`<section class="box center"><h2>جارٍ حفظ نتيجتك</h2><div class="big">${money(r.p)}</div><p id="err" class="err"></p><div class="row" id="after"></div></section>`,true);
+  const box=$('#err');
+  try{const s=await api('submit',r);if(!s||!s.result)throw 0;store.set('pending',null);store.set('mine',{n:r.n,g:r.g});if(box.isConnected)finish(s)}
+  catch(e){if(!box.isConnected)return;box.textContent=NET+' نتيجتك محفوظة على هذا الجهاز.';
+    $('#after').innerHTML='<button id="again">أعد الإرسال</button>';$('#again').onclick=()=>submit(r)}
+}
+
+const PLACE=['','الأول','الثاني','الثالث'];
+function finish(s){
+  const r=s.result;
+  show(`<section class="box center"><h2>أحسنت يا ${esc(r.n.split(' ')[0])}!</h2><p><b>${esc(r.n)}</b><br>مدرسة جبل طارق · الصف ${r.g} · جمعة ${esc(r.w)}</p>
+  <div class="big">${money(r.p)}</div><p>إجابات صحيحة: <b>${r.c} من 16</b><br>مجموع زمنك: <b>${secs(r.t)}</b></p></section>
+  <section class="box center"><h2>ترتيبك في صفك</h2><div class="big">${PLACE[s.rank]?'المركز '+PLACE[s.rank]:'المركز '+s.rank}</div>
+  <p>عدد المشاركين في صفك حتى الآن: ${s.total}. قد يتغير الترتيب بعد مشاركة زملائك.</p>
+  <div class="row"><button id="fresh">حدّث ترتيبي</button></div><p class="err" id="err"></p></section>
+  <div class="row" style="margin-top:16px"><button class="ghost" id="back">الرئيسية</button></div>`,true);
+  $('#fresh').onclick=async e=>{e.target.disabled=true;const box=$('#err');try{const x=await api('status',{n:r.n,g:r.g});if(!box.isConnected)return;
+    if(x.played&&x.played.result.w===r.w)finish(x.played);else box.textContent='انتهت مسابقة ذلك الأسبوع.'}catch(z){box.textContent=NET}e.target.disabled=false};
+  $('#back').onclick=home;
+}
+
+function teacher(){
+  show(`<section class="box"><h2>دخول المعلم</h2><label for="pin">الرقم السري</label><input id="pin" type="password" inputmode="numeric"><div class="row"><button id="go">دخول</button><button class="ghost" id="back">رجوع</button></div><p class="err" id="err" role="alert"></p></section>`,true);
+  $('#back').onclick=home;
+  $('#go').onclick=async e=>{const pin=$('#pin').value,box=$('#err');e.target.disabled=true;box.textContent='';
+    try{const d=await api('teacher',{pin});if(!box.isConnected)return;if(d.ok)return panel(pin,d);box.textContent='الرقم السري غير صحيح.'}catch(x){box.textContent=NET}e.target.disabled=false};
+}
+const when=d=>d?new Intl.DateTimeFormat('ar-JO-u-nu-latn',{timeZone:'Asia/Amman',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}).format(new Date(d)):'';
+function panel(pin,d,w,g,note){
+  w=w||d.week;g=g||0;
+  const weeks=[...new Set([d.week,...d.rows.map(r=>r.w)])].sort().reverse(), inWeek=d.rows.filter(r=>r.w===w);
+  const card=(r,k)=>`<div class="win ${k?'two':''}"><em>${k?'المركز الثاني':'المركز الأول'}</em>${r?`<b>${esc(r.n)}</b>${money(r.p)}<br>الزمن: ${secs(r.t)}<br>صحيح: ${r.c} من 16`:'<b>بانتظار البطل</b>'}</div>`;
+  const blocks=(g?[g]:[4,5,6,7,8]).map(x=>{const l=sorted(inWeek.filter(r=>r.g===x));
+    return`<section class="box"><h2 class="center">الصف ${x} · المشاركون: ${l.length}</h2>${l.length?`<div class="podium">${card(l[0],0)}${card(l[1],1)}</div>
+    <div class="scroll"><table><tr><th>المركز</th><th>الاسم</th><th>الدنانير</th><th>الزمن</th><th>صحيح</th><th>خطأ</th><th>وقت المشاركة</th></tr>${l.map((r,k)=>`<tr><td>${k+1}</td><td>${esc(r.n)}</td><td>${money(r.p)}</td><td>${secs(r.t)}</td><td>${r.c}</td><td>${16-r.c}</td><td>${when(r.d)}</td></tr>`).join('')}</table></div>`:'<p class="center">لا توجد مشاركات بعد.</p>'}</section>`}).join('');
+  show(`<section class="box"><h2 class="center">صفحة المعلم</h2>
+  ${ONLINE?'':'<p class="center" style="color:var(--mid)">هذه النسخة تعرض نتائج الطلبة الذين شاركوا من هذا الجهاز فقط.</p>'}
+  <p class="center">عدد المشاركين في الجمعة المختارة: <b>${inWeek.length}</b></p>
+  <label for="wk">جمعة</label><select id="wk" style="font:500 1rem var(--b);padding:8px;border-radius:10px;margin-bottom:14px;background:#06151d;color:var(--fg)">${weeks.map(x=>`<option ${x===w?'selected':''}>${esc(x)}</option>`).join('')}</select>
+  <div class="grades" style="grid-template-columns:repeat(6,1fr)">${[0,4,5,6,7,8].map(x=>`<button data-g="${x}" aria-pressed="${x===g}">${x||'الكل'}</button>`).join('')}</div>
+  <div class="row"><button id="fresh">تحديث النتائج</button><button class="ghost" id="back">خروج</button></div><p class="err" id="err" role="status" style="color:var(--go)">${note||''}</p></section>
+  ${blocks}
+  <section class="box"><h2>أدوات</h2><div class="row"><button class="ghost" id="open">افتح المسابقة لهذا الأسبوع في غير يوم الجمعة</button><button class="ghost" id="cancel">ألغِ المحاولة غير المكتملة على هذا الجهاز</button><button class="ghost" id="wipe">امسح نتائج هذا الأسبوع</button></div><p class="err" id="err2" role="status" style="color:var(--go)"></p></section>`,true);
+  view.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>panel(pin,d,w,+b.dataset.g));
+  $('#wk').onchange=e=>panel(pin,d,e.target.value,g);$('#back').onclick=home;
+  const act=async(action,msg)=>{const box=$('#err');try{const n=await api('teacher',{pin,action});if(box.isConnected&&n.ok)panel(pin,n,w,g,msg)}catch(x){box.textContent=NET;$('#err2').textContent=NET}};
+  $('#fresh').onclick=()=>act(null,'تم التحديث');
+  $('#open').onclick=()=>act('open','المسابقة مفتوحة الآن لهذا الأسبوع.');
+  $('#cancel').onclick=()=>{store.set('current',null);store.set('pending',null);$('#err2').textContent='أُلغيت المحاولة.'};
+  let sure=false;$('#wipe').onclick=e=>{if(!sure){sure=true;e.target.textContent='اضغط مرة ثانية لتأكيد المسح';return}act('wipe','مُسحت نتائج هذا الأسبوع.')};
+}
+home();
+</script>
+
+</body></html>
